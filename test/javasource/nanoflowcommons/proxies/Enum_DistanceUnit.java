@@ -6,9 +6,9 @@ package nanoflowcommons.proxies;
 
 public enum Enum_DistanceUnit
 {
-	KILOMETER("644dacb2-18aa-4ef9-bcaf-42fff879683f"),
-	STATUTE_MILE("0de6c9b2-6dbb-4d14-815c-1bf5f6a047d4"),
-	NAUTICAL_MILE("40967137-3578-4d13-961a-af0a22c8b8f1");
+	KILOMETER("821a32ac-df80-4fa9-9130-724e33082d9b"),
+	STATUTE_MILE("6e6aed29-cc95-4f70-ae82-06182f40b3a1"),
+	NAUTICAL_MILE("4ed0e804-1a07-44b8-82fa-75e750ff7a9b");
 
 	private final java.lang.String i18nCaptionKey;
 	
